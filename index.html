@@ -1,0 +1,28 @@
+<!doctype html>
+<html>
+  <head>
+    <script type="module" src="./main.js"></script>
+    <link rel="stylesheet" href="./main.css" />
+  </head>
+  <body>
+    <header>
+      <h1>Chat</h1>
+    </header>
+    <div class="layout">
+      <nav id="channels"></nav>
+      <main>
+        <header id="channel-header">
+          <h2 id="channel-title"></h2>
+        </header>
+        <section id="channel-messages">
+        </section>
+        <footer id="channel-input">
+          <form>
+            <textarea id="new-message" required></textarea>
+            <button type="submit">Send</button>
+          </form>
+        </footer>
+      </main>
+    </div>
+  </body>
+</html>
