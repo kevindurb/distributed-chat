@@ -5,21 +5,21 @@
     <link rel="stylesheet" href="./main.css" />
   </head>
   <body>
-    <header>
+    <header class="header header--fixed">
       <h1>Chat</h1>
     </header>
     <div class="layout">
-      <nav id="channels"></nav>
-      <main>
-        <header id="channel-header">
-          <h2 id="channel-title"></h2>
+      <nav class="channel-list" id="channels"></nav>
+      <main class="messages-area">
+        <header class="messages-area__header" id="channel-header">
+          <h2 id="channel-title">#my-channel</h2>
         </header>
-        <section id="channel-messages">
+        <section class="messages-area__messages" id="channel-messages">
         </section>
-        <footer id="channel-input">
-          <form>
-            <textarea id="new-message" required></textarea>
-            <button type="submit">Send</button>
+        <footer class="messages-area__form">
+          <form class="new-message-form">
+            <textarea class="new-message-form__textarea" id="new-message" required></textarea>
+            <button class="new-message-form__submit" type="submit">Send</button>
           </form>
         </footer>
       </main>
